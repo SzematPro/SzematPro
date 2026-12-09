@@ -1,3 +1,5 @@
+<a href="https://szemat.pro/"><img src="assets/header.jpg" width="100%" alt="From pilot to production. Waldemar Szemat, AI Solutions Architect and Fractional Head of AI. A model footbridge carries a line of amber light from a small glass pavilion to the lit doorway of a concrete building."></a>
+
 # Waldemar Szemat
 
 **AI Solutions Architect · Fractional Head of AI · Santiago, Chile · Remote by default**
